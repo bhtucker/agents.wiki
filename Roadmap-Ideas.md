@@ -6,13 +6,14 @@ V1 should be doable by 'mid June' and V2 should require contributions into July
 ### Benson's roadmap ideas
 
 V1:
-* Nice Sphinx docs
+* Accurate readme
 * Message passing visualization for Networkx
 * Support for 'noise' features and feature spaces that can uniquely identify nodes
 * Basic analysis in iPython Notebooks in the repo
 * Thin but wide test coverage: many end-to-end tests, but less priority on unit/functional tests
 
 V2:
+* Sphinx docs
 * Multilayer neural net learners
 * Bayesian (distribution-updating) learners
 * Conditional probability in attribute/edge creation
