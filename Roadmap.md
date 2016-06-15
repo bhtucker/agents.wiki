@@ -6,7 +6,7 @@ V1 should be doable by 'mid June' and V2 should require contributions into July
 ### Roadmap ideas
 
 V1:
-* Accurate readme
+* ~~Accurate readme~~
 * ~~Basic analysis in iPython Notebooks in the repo~~
 * ~~Enforce conneted networks~~
 * Thin but wide test coverage: many end-to-end tests, but less priority on unit/functional tests
