@@ -34,3 +34,12 @@ One approach:
 Of course, the `ConfigReader` would need to also support a syntax for conditionally dependent attribute distributions.
 
 
+### Tracking Learning Stats
+
+The code within environments/nodes should only be concerned with handling tasks / learning, not recording the learning process for analysis!
+
+The pattern for analysis should be that analysis functions inspect the state of environment/nodes.
+
+A ToDo on this front is cutting out `success_lens` tracking from environments and offering a similar function in `analysis`
+
+
